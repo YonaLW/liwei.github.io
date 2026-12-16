@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-Project experience
+Research Projects
 ======
 * **[2024.03 - Now]:**  [EU GECKO project “Design for IGA-type discretization workflows”](https://gecko.cimne.com/), Researcher
   * Description:
@@ -20,7 +20,7 @@ Project experience
   * Developed IGA-based reduced-order models combining Proper Orthogonal Decomposition (POD) and the Discrete Empirical Interpolation Method (DEIM) for nonlinear dynamic analysis of parameterized Kirchhoff--Love shell structures, improving computational efficiency by 50\%.
   * Generated and analyzed cylindrical-shell deformation data using Abaqus and Grasshopper to support model development, verification, and validation.
 
-Visiting Activities
+Research Visits and Secondments
 ======
 * **[2024.04.01 - 2026.04.30]:**  Greece, [BETA CAE Systems](https://www.cadence.com/en_US/home/tools/engineering-simulation.html), Researcher
 * **[2025.10.01 - 2025.12.19]:**  Spain, [Applus+ IDIADA](https://www.applusidiada.com/global/es/), Researcher
@@ -28,7 +28,9 @@ Visiting Activities
 
 Work experience
 ======
- * **[2022.04 - 2024.02]:** [AVIC General Huanan Aircraft Industry Co., Ltd, China](https://www.avicgeneral.com/sy/index.shtml), Aircraft Structural Design Engineer -- AG600 Amphibious Aircraft
+ * **[2022.04 - 2024.02]:** [AVIC General Huanan Aircraft Industry Co., Ltd, China](https://www.avicgeneral.com/sy/index.shtml)
+   * **Position:** Aircraft Structural Design Engineer
+   * **Project:** AG600 Amphibious Aircraft — Door Systems (ATA 52)
     * Developed 3D CAD models of mechanical components and assemblies for AG600 aircraft door systems using CATIA V5, optimized the airdrop-hatch operating mechanism, and designed mounting arrangements for door-position proximity switches, supporting the design, integration, and maintainability of aircraft door systems (ATA 52).
     * Contributed to the structural design and optimization of AG600 aircraft floats to withstand hydrodynamic and wave impact loads.
     * Developed a MATLAB-based flight test data analysis tool to synchronize door-position proximity-switch signals with flight parameters and engine operating data, replacing manual data screening and accelerating anomaly detection and fault isolation during ground and flight tests.
