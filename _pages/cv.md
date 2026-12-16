@@ -22,7 +22,7 @@ Research Projects
 
 Research Visits and Secondments
 ======
-* **[2024.04.01 - 2026.04.30]:**  Greece, [BETA CAE Systems](https://www.cadence.com/en_US/home/tools/engineering-simulation.html), Researcher
+* **[2024.04.01 - 2026.04.30]:**  Greece, [Cadence BETA CAE Systems](https://www.cadence.com/en_US/home/tools/engineering-simulation.html), Researcher
 * **[2025.10.01 - 2025.12.19]:**  Spain, [Applus+ IDIADA](https://www.applusidiada.com/global/es/), Researcher
 * **[2024.05.01 - 2024.07.23]:**  Germany, [Technische Universität Braunschweig](https://www.tu-braunschweig.de/en/), [Institute of Structural Analysis](https://www.tu-braunschweig.de/en/isd), Researcher
 
