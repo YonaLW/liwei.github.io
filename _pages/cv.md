@@ -9,21 +9,6 @@ redirect_from:
 
 {% include base_path %}
 
-Education
-======
-* **[2024.03 - Now]:** Ph.D. candidate in Mechanical Engineering, [Aristotle University of Thessaloniki](https://www.auth.gr/en/), Greece
-* **[2019.09 - 2022.04]:** M.E. in Aircraft Design, [Nanjing University of Aeronautics and Astronautics](https://www.nuaa.edu.cn/), China
-* **[2015.09 - 2019.07]:** B.E. in Mechanical Engineering, [Henan Polytechnic University](https://www.hpu.edu.cn/), China
-
-Work experience
-======
- * **[2022.04 - 2024.02]:** [AVIC General Huanan Aircraft Industry Co., Ltd, China](https://www.avicgeneral.com/sy/index.shtml), Aircraft Structural Design Engineer
-    * Optimized the existing AG600 airdrop-hatch mechanism and designed mounting arrangements for hatch-door proximity switches in CATIA V5, while supporting maintenance engineering.
-    * Developed a MATLAB tool to time-synchronize hatch-door proximity-switch signals with flight parameters and engine operating data, replacing manual screening and accelerating anomaly detection and fault localization during ground and flight tests.
-    * Planned and reviewed Means of Compliance (MoC) test procedures for AG600 hatch-door proximity-switch and actuation systems, identified additional qualification requirements, and prepared supporting airworthiness certification documentation.
-    * Coordinated cross-functional design, on-site assembly, and supplier teams to resolve design, installation, and operational issues.
-    * Contributed to the structural design and wave-resistance optimization of AG600 float structures.
-
 Project experience
 ======
 * **[2024.03 - Now]:**  [EU GECKO project “Design for IGA-type discretization workflows”](https://gecko.cimne.com/), Researcher
@@ -32,7 +17,7 @@ Project experience
   * Duties include:
     * Implementation of IGA in the design and analysis workflow of machine elements and systems
 * **[2019.09 - 2022.04]:**  [China National Natural Science Foundation (Grant no. 11972187, 12002161)], Researcher
-  * Developed IGA-based reduced-order models combining Proper Orthogonal Decomposition (POD) and the Discrete Empirical Interpolation Method (DEIM) for nonlinear dynamic analysis of parameterized Kirchhoff--Love shell structures, improving computational efficiency by 50%.
+  * Developed IGA-based reduced-order models combining Proper Orthogonal Decomposition (POD) and the Discrete Empirical Interpolation Method (DEIM) for nonlinear dynamic analysis of parameterized Kirchhoff--Love shell structures, improving computational efficiency by 50\%.
   * Generated and analyzed cylindrical-shell deformation data using Abaqus and Grasshopper to support model development, verification, and validation.
 
 Visiting Activities
@@ -40,6 +25,22 @@ Visiting Activities
 * **[2024.04.01 - 2026.04.30]:**  Greece, [BETA CAE Systems](https://www.cadence.com/en_US/home/tools/engineering-simulation.html), Researcher
 * **[2025.10.01 - 2025.12.19]:**  Spain, [Applus+ IDIADA](https://www.applusidiada.com/global/es/), Researcher
 * **[2024.05.01 - 2024.07.23]:**  Germany, [Technische Universität Braunschweig](https://www.tu-braunschweig.de/en/), [Institute of Structural Analysis](https://www.tu-braunschweig.de/en/isd), Researcher
+
+Work experience
+======
+ * **[2022.04 - 2024.02]:** [AVIC General Huanan Aircraft Industry Co., Ltd, China](https://www.avicgeneral.com/sy/index.shtml), Aircraft Structural Design Engineer -- AG600 Amphibious Aircraft
+    * Developed 3D CAD models of mechanical components and assemblies for AG600 aircraft door systems using CATIA V5, optimized the airdrop-hatch operating mechanism, and designed mounting arrangements for door-position proximity switches, supporting the design, integration, and maintainability of aircraft door systems (ATA 52).
+    * Contributed to the structural design and optimization of AG600 aircraft floats to withstand hydrodynamic and wave impact loads.
+    * Developed a MATLAB-based flight test data analysis tool to synchronize door-position proximity-switch signals with flight parameters and engine operating data, replacing manual data screening and accelerating anomaly detection and fault isolation during ground and flight tests.
+    * Reviewed and refined laboratory test (MoC 4) and equipment qualification (MoC 9) procedures, and planned and reviewed ground test (MoC 5) procedures for AG600 door-position proximity switches and door actuation systems, with reference to CCAR-25-R4, Section 25.783 (Fuselage Doors).
+    * Coordinated cross-functional engineering teams, on-site assembly personnel, and suppliers to resolve mechanical design, installation, system integration, and operational issues.
+    * Supported engineering change and configuration management within a PLM environment, including processing Engineering Change Requests (ECRs) and Engineering Change Notices (ECNs), updating CATIA V5 models, engineering documentation, and Bills of Materials (BOMs) and managing revision control and controlled release workflows.
+
+Education
+======
+* **[2024.03 - Now]:** Ph.D. candidate in Mechanical Engineering, [Aristotle University of Thessaloniki](https://www.auth.gr/en/), Greece
+* **[2019.09 - 2022.04]:** M.E. in Aircraft Design, [Nanjing University of Aeronautics and Astronautics](https://www.nuaa.edu.cn/), China
+* **[2015.09 - 2019.07]:** B.E. in Mechanical Engineering, [Henan Polytechnic University](https://www.hpu.edu.cn/), China
 
 
 Publications
